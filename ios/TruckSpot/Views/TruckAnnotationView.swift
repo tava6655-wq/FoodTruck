@@ -8,7 +8,7 @@ struct TruckAnnotationView: View {
             Image(systemName: "box.truck.fill")
                 .resizable()
                 .frame(width: 30, height: 30)
-                .foregroundColor(.orange)
+                .foregroundColor(.primaryOrange)
                 .padding(5)
                 .background(Color.white)
                 .clipShape(Circle())

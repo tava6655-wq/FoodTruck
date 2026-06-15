@@ -13,10 +13,10 @@ struct TruckDetailView: View {
                 ZStack(alignment: .bottomTrailing) {
                     if let firstPhoto = viewModel.photos.first {
                         // In a real app, use AsyncImage
-                        Color.orange.frame(height: 200)
+                        Color.primaryOrange.frame(height: 200)
                             .overlay(Text("Photo Placeholder").foregroundColor(.white))
                     } else {
-                        Color.gray.frame(height: 200)
+                        Color.textLight.frame(height: 200)
                     }
                     
                     NavigationLink(destination: PhotoGalleryView(photos: viewModel.photos)) {
@@ -37,9 +37,9 @@ struct TruckDetailView: View {
                             .bold()
                         Spacer()
                         
-                        Button(action: { isPinned.toggle() }) {
-                            Image(systemName: isPinned ? "pin.fill" : "pin")
-                                .foregroundColor(.blue)
+                        Button(action: { viewModel.togglePin() }) {
+                            Image(systemName: viewModel.isPinned ? "pin.fill" : "pin")
+                                .foregroundColor(.secondaryBlue)
                         }
                         
                         Button(action: { showingEditTruck = true }) {
@@ -50,15 +50,15 @@ struct TruckDetailView: View {
                     if let category = viewModel.truck.category {
                         Text(category)
                             .font(.headline)
-                            .foregroundColor(.secondary)
+                            .foregroundColor(.textLight)
                     }
                     
                     HStack {
                         Image(systemName: "star.fill")
-                            .foregroundColor(.yellow)
+                            .foregroundColor(.accentYellow)
                         Text(String(format: "%.1f", viewModel.truck.rating ?? 0))
                         Text("(\(viewModel.truck.reviewCount ?? 0) reviews)")
-                            .foregroundColor(.secondary)
+                            .foregroundColor(.textLight)
                     }
                     
                     if let description = viewModel.truck.description {

@@ -27,7 +27,7 @@ struct LoginView: View {
                 
                 if let error = errorMessage {
                     Text(error)
-                        .foregroundColor(.red)
+                        .foregroundColor(.errorRed)
                         .font(.caption)
                 }
                 
@@ -38,7 +38,7 @@ struct LoginView: View {
                         Text("Login")
                             .frame(maxWidth: .infinity)
                             .padding()
-                            .background(Color.orange)
+                            .background(Color.primaryOrange)
                             .foregroundColor(.white)
                             .cornerRadius(10)
                     }
@@ -48,7 +48,7 @@ struct LoginView: View {
                 
                 NavigationLink(destination: SignupView()) {
                     Text("Don't have an account? Sign up")
-                        .foregroundColor(.blue)
+                        .foregroundColor(.secondaryBlue)
                 }
                 
                 Spacer()

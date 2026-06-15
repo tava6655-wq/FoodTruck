@@ -8,7 +8,7 @@ struct AdBannerView: View {
             .font(.caption)
             .padding()
             .frame(maxWidth: .infinity)
-            .background(Color.gray.opacity(0.2))
+            .background(Color.backgroundGray)
             .cornerRadius(8)
             .padding(.horizontal)
     }

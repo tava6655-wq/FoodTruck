@@ -43,7 +43,7 @@ struct SignupView: View {
             
             if let error = errorMessage {
                 Text(error)
-                    .foregroundColor(.red)
+                    .foregroundColor(.errorRed)
                     .font(.caption)
             }
             
@@ -54,7 +54,7 @@ struct SignupView: View {
                     Text("Sign Up")
                         .frame(maxWidth: .infinity)
                         .padding()
-                        .background(Color.orange)
+                        .background(Color.primaryOrange)
                         .foregroundColor(.white)
                         .cornerRadius(10)
                 }
@@ -64,7 +64,7 @@ struct SignupView: View {
             
             Button(action: { presentationMode.wrappedValue.dismiss() }) {
                 Text("Already have an account? Login")
-                    .foregroundColor(.blue)
+                    .foregroundColor(.secondaryBlue)
             }
             
             Spacer()

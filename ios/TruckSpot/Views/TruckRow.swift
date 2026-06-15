@@ -31,13 +31,13 @@ struct TruckRow: View {
             VStack(alignment: .trailing) {
                 HStack(spacing: 2) {
                     Image(systemName: "star.fill")
-                        .foregroundColor(.yellow)
+                        .foregroundColor(.accentYellow)
                     Text(String(format: "%.1f", truck.rating ?? 0))
                 }
                 .font(.caption)
                 Text("\(truck.reviewCount ?? 0) reviews")
                     .font(.caption2)
-                    .foregroundColor(.secondary)
+                    .foregroundColor(.textLight)
             }
         }
     }

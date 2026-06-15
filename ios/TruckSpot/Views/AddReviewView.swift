@@ -13,7 +13,7 @@ struct AddReviewView: View {
                 HStack {
                     ForEach(1...5, id: \.self) { i in
                         Image(systemName: i <= rating ? "star.fill" : "star")
-                            .foregroundColor(.yellow)
+                            .foregroundColor(.accentYellow)
                             .onTapGesture {
                                 rating = i
                             }
